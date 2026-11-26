@@ -1,0 +1,40 @@
+name: termini_modul
+description: Flutter screen with free time slots, embedded in a native Android app (add-to-app).
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  design_tokens:
+    path: ../packages/design_tokens
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Fraunces
+      fonts:
+        - asset: assets/fonts/fraunces/Fraunces72pt-Regular.ttf
+        - asset: assets/fonts/fraunces/Fraunces72pt-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/fraunces/Fraunces72pt-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter/Inter-Regular.ttf
+        - asset: assets/fonts/inter/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/inter/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/inter/Inter-Bold.ttf
+          weight: 700
+  module:
+    androidX: true
+    androidPackage: rs.raf.p08.termini_modul
+    iosBundleIdentifier: rs.raf.p08.terminiModul

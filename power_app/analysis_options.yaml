@@ -1,0 +1,9 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - lib/platform/android_bindings.g.dart
+    - build/**
+    - android/**
+    - web/**
+    - macos/**

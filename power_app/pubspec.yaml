@@ -1,0 +1,42 @@
+name: power_app
+description: Guest app screen that reads the power-saving state through a channel and through JNI.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  design_tokens:
+    path: ../packages/design_tokens
+  flutter:
+    sdk: flutter
+  jni: 1.2.1
+  jni_flutter: 1.1.0
+  power_state:
+    path: ../power_state
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  jnigen: 1.1.0
+  pigeon: 30.0.4
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Fraunces
+      fonts:
+        - asset: assets/fonts/fraunces/Fraunces72pt-Regular.ttf
+        - asset: assets/fonts/fraunces/Fraunces72pt-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/fraunces/Fraunces72pt-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter/Inter-Regular.ttf
+        - asset: assets/fonts/inter/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/inter/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/inter/Inter-Bold.ttf
+          weight: 700
