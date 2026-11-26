@@ -58,7 +58,16 @@ flutter run -d chrome
 
 Na obe platforme ekran prikazuje `štednja: unknown → uobičajeno osvežavanje termina`. Plugin za njih ima samo Dart klasu: `dartPluginClass` za macOS, Windows i Linux i `pluginClass` sa `fileName` za veb (`power_state/pubspec.yaml`).
 
-Stanje sa predavanja: u `power_state/pubspec.yaml` ostaviti samo `android` i `macos`. Gradnja za veb i dalje prolazi, a u pregledaču poziv pada:
+Stanje iz pitalice 1: u `power_state/pubspec.yaml` ostaviti samo `android`. Analiza i gradnja za veb prolaze:
+
+```
+$ flutter analyze
+No issues found!
+$ flutter build web
+✓ Built build/web
+```
+
+U pregledaču poziv pada, jer za veb nije registrovana nijedna implementacija, pa poruku kanala nema ko da primi:
 
 ```
 PlatformException(channel-error, Unable to establish connection on channel: "dev.flutter.pigeon.power_state.PowerApi.isPowerSaveMode".)
